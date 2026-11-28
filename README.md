@@ -23,6 +23,9 @@ Cykl wykładów ruszył we wrześniu. W planie jest m. in. Python, klasyczny ma
 | 9  | 14.11.2026 | Wstęp do przetwarzania języka naturalnego (NLP) |
 | 10 | 21.11.2026 | Sieci rekurencyjne |
 | 11 | 28.11.2026 | Wprowadzenie do architektury Transformer |
+| 12 | 05.12.2026 | Duże modele językowe (LLM) i Hugging Face |
+| 13 | 12.12.2026 | Audio I - podstawy |
+| 14 | 19.12.2026 | Audio II - algorytmy i modele |
 | ... | ... | ... |
 
 
